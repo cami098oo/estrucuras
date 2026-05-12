@@ -1,0 +1,332 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 6/05/2026, 4:01:01 p. m.
+    Author     : Juan Guillermo
+*/
+/* RESET GENERAL */
+/* RESET */
+*/* =========================
+   RESET GENERAL
+========================= */
+* /* =====================================
+   RESET + CONFIG GENERAL
+===================================== */
+*/* =========================
+   RESET GENERAL
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY LOGIN
+========================= */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        linear-gradient(rgba(24,119,242,0.65),
+        rgba(66,165,245,0.65)),
+        url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* =========================
+   CAJA PRINCIPAL LOGIN
+========================= */
+.contenedor {
+    width: 100%;
+    max-width: 430px;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(14px);
+    padding: 40px 35px;
+    border-radius: 24px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    text-align: center;
+    animation: aparecer 0.7s ease;
+}
+
+/* ANIMACIÓN */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   LOGO / TITULO
+========================= */
+h1 {
+    color: #1877f2;
+    font-size: 38px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.subtitulo {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* =========================
+   FORMULARIO
+========================= */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    text-align: left;
+}
+
+/* LABELS */
+label {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #dcdfe3;
+    border-radius: 14px;
+    font-size: 15px;
+    background: #f7f8fa;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1877f2;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(24,119,242,0.15);
+}
+
+/* ICONO VISUAL */
+.input-box {
+    position: relative;
+}
+
+/* =========================
+   BOTÓN INGRESAR
+========================= */
+button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(135deg, #1877f2, #42a5f5);
+    color: white;
+    border: none;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(24,119,242,0.25);
+}
+
+/* =========================
+   LINKS
+========================= */
+a {
+    display: inline-block;
+    margin-top: 14px;
+    color: #1877f2;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #0f5dcf;
+    text-decoration: underline;
+}
+
+/* =========================
+   DIVISOR
+========================= */
+.divisor {
+    margin: 22px 0;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #888;
+    font-size: 14px;
+}
+
+.divisor::before,
+.divisor::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.divisor::before {
+    margin-right: 10px;
+}
+
+.divisor::after {
+    margin-left: 10px;
+}
+
+/* =========================
+   BOTÓN REGISTRO
+========================= */
+.btn-registro {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #42b72a;
+    color: white;
+    border-radius: 14px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.btn-registro:hover {
+    background: #36a420;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER LOGIN
+========================= */
+.footer-login {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 500px) {
+
+    .contenedor {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    button,
+    .btn-registro {
+        font-size: 15px;
+    }
+}
+/* =====================================
+   MENSAJES DE ÉXITO / ERROR
+===================================== */
+.mensaje {
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 18px 22px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    animation: aparecerMensaje 0.5s ease;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ÉXITO */
+.mensaje-exito {
+
+   background: white;
+    color: #1877f2 !important;
+    border: 2px solid #1877f2;
+    box-shadow: 0 8px 20px rgba(24,119,242,0.15);
+
+}
+
+/* ERROR */
+.mensaje-error {
+    color: #1877f2 !important;
+    border: 2px solid #1877f2;
+    box-shadow: 0 8px 20px rgba(24,119,242,0.15);
+}
+
+/* INFO */
+.mensaje-info {
+      color: #1877f2 !important;
+    border: 2px solid #1877f2;
+    box-shadow: 0 8px 20px rgba(24,119,242,0.15);
+}
+
+/* ANIMACIÓN */
+@keyframes aparecerMensaje {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* AJUSTE IMÁGENES PUBLICACIONES */
+.card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden; /* EVITA QUE LA IMAGEN SE SALGA */
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 240px; /* TAMAÑO FIJO */
+    object-fit: cover; /* AJUSTA SIN DEFORMAR */
+    display: block;
+    border-radius: 0; /* PARA QUE NO ROMPA EL CONTENEDOR */
+}
+.btn-eliminar{
+    background: #d93025;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+.mensaje {
+
+    background: white;
+
+    width: 100%;
+    max-width: 500px;
+
+    margin: 120px auto;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    font-family: Arial, sans-serif;
+}
+

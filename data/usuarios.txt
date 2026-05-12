@@ -1,0 +1,8 @@
+
+Guillermo,jg@gmail.com,098765,arrendador
+Armando,Ag@gmail.com,4444,arrendatario
+camiilo,camilo@gmail.com,1234,arrendador
+esta,esta@gmail.com,1234,arrendatario
+ads,esta@gmail.com,1234,arrendatario
+AW,esta@gmail.com,1234,arrendatario
+asd,asd@gmail.com,9999,arrendatario
